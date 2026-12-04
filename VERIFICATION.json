@@ -1,0 +1,11 @@
+{
+ "service": "swarm-orchestrator",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "19 passed in 3.02s",
+ "test_files": 2,
+ "seconds": 4.87,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": []
+}
